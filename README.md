@@ -25,6 +25,7 @@ OpenAPI documentation, responsive UI, automated tests, and containerization.
 - class-validator and class-transformer
 - Swagger / OpenAPI
 - Jest and Supertest
+- CSS with responsive layouts
 
 ## Structure
 
