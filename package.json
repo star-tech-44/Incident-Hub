@@ -1,0 +1,23 @@
+{
+  "name": "incident-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React and NestJS incident operations dashboard.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run start:dev -w api\" \"npm run dev -w web\"",
+    "build": "npm run build -w @incident-hub/shared && npm run build -w api && npm run build -w web",
+    "lint": "npm run lint:check -w api && npm run lint -w web",
+    "test": "npm test -w api -- --runInBand",
+    "test:e2e": "npm run test:e2e -w api -- --runInBand"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
