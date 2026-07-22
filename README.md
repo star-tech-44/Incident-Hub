@@ -3,7 +3,7 @@
 A modern full-stack incident response dashboard built with React 19, NestJS 11,
 and TypeScript. Incident Hub is a public portfolio project demonstrating
 monorepo architecture, shared contracts, REST API design, runtime validation,
-<!-- OpenAPI documentation, responsive UI, automated tests, and containerization. -->
+OpenAPI documentation, responsive UI, automated tests, and containerization.
 
 ## Highlights
 
