@@ -5,7 +5,6 @@ and TypeScript. Incident Hub is a public portfolio project demonstrating
 monorepo architecture, shared contracts, REST API design, runtime validation,
 OpenAPI documentation, responsive UI, automated tests, and containerization.
 
-
 ## Highlights
 
 - Live incident timeline and operational metrics
